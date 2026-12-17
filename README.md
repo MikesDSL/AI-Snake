@@ -22,3 +22,14 @@
   - Go right
 - DOWN ARROW
   - Go down
+ 
+### A*
+I decided to use A* because of its reputation and easy to implement heat calculations, as well as how fast/efficient it is.
+However, it isn't exactly true to A* as the calculations I did are a bit weird BUT WORK WONDEFULLY. It checks the new tile's gCost and also adds a value depending on the heat zone level, with higher levels to make the avoidance more noticeable.
+
+  ### Credits
+  GeeksForGeeks https://www.geeksforgeeks.org/dsa/a-search-algorithm/
+   - tweaked their A* implementation to fit into my code and use different data structures.
+
+ Santino
+   - saved me some headaches by explaining a few things I was having problems with more in depth and giving me some tips
