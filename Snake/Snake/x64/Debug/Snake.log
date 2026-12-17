@@ -1,0 +1,16 @@
+﻿  Snake.cpp
+C:\Users\Miks\Desktop\Snake\Snake\Snake\Snake.cpp(54,72): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\Miks\Desktop\Snake\Snake\Snake\Snake.cpp(58,72): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\Miks\Desktop\Snake\Snake\Snake\Snake.cpp(63,72): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\Miks\Desktop\Snake\Snake\Snake\Snake.cpp(67,72): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\Miks\Desktop\Snake\Snake\Snake\Snake.cpp(73,79): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\Miks\Desktop\Snake\Snake\Snake\Snake.cpp(79,79): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\Miks\Desktop\Snake\Snake\Snake\Snake.cpp(85,80): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\Miks\Desktop\Snake\Snake\Snake\Snake.cpp(91,80): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\Miks\Desktop\Snake\Snake\Snake\Snake.cpp(147,15): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Miks\Desktop\Snake\Snake\Snake\Snake.cpp(244,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Miks\Desktop\Snake\Snake\Snake\Snake.cpp(265,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Miks\Desktop\Snake\Snake\Snake\Snake.cpp(319,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Miks\Desktop\Snake\Snake\Snake\Snake.cpp(368,18): warning C4244: 'argument': conversion from 'float' to 'const unsigned __int64', possible loss of data
+C:\Users\Miks\Desktop\Snake\Snake\Snake\Snake.cpp(368,25): warning C4244: 'argument': conversion from 'float' to 'const unsigned __int64', possible loss of data
+  Snake.vcxproj -> C:\Users\Miks\Desktop\Snake\Snake\x64\Debug\Snake.exe
