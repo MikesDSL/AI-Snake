@@ -28,6 +28,7 @@ void Snake::Main()
 }
 void Snake::Restart()
 {
+	AImode = false;
 	grid.clear();
 	for (int i = 0; i < maxRow; i++)
 	{
@@ -41,7 +42,8 @@ void Snake::Restart()
 		}
 		grid.push_back(columnRows);
 	}
-	
+
+
 	Piece* pos = GetGridTileFromPos(randomPositionVector());
 
 	pos->type = 10;
