@@ -22,7 +22,10 @@
   - Go right
 - DOWN ARROW
   - Go down
- 
+
+### Dependencies
+- Raylib (include lib and headers)
+
 ### A*
 I decided to use A* because of its reputation and easy to implement heat calculations, as well as how fast/efficient it is.
 However, it isn't exactly true to A* as the calculations I did are a bit weird BUT WORK WONDEFULLY. It checks the new tile's gCost and also adds a value depending on the heat zone level, with higher levels to make the avoidance more noticeable.
